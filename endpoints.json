@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "services": {
     "cn": {
-      "baseURL": "http://47.120.49.23",
+      "baseURL": "https://8.152.215.100",
       "enabled": true
     },
     "global": {
